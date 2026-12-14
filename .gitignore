@@ -1,0 +1,19 @@
+# Entorno virtual de Python
+.venv/
+venv/
+env/
+
+# Archivos compilados y caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Dataset descargado (se regenera ejecutando: python prepare_data.py)
+data/
+
+# Archivos temporales del sistema y editores
+.DS_Store
+*.swp
+.vscode/
+.idea/
